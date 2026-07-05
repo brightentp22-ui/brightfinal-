@@ -126,6 +126,17 @@ export default function Contact() {
               </div>
 
               <div>
+                <label htmlFor="phone" className="block text-sm font-medium text-slate-700">Phone Number</label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  className="mt-2 block w-full rounded-lg border-slate-300 shadow-sm focus:border-brand-500 focus:ring-brand-500 bg-slate-50 border p-3 text-slate-900"
+                  placeholder="+91 98765-43210"
+                />
+              </div>
+
+              <div>
                 <label htmlFor="message" className="block text-sm font-medium text-slate-700">Message</label>
                 <textarea
                   id="message"
